@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+*.log
+*.env
+.env
+venv/
+.venv/
+env/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Audio & generated files
+*.wav
+*.mp3
+
+# Python build files
+build/
+dist/
+*.egg-info/
